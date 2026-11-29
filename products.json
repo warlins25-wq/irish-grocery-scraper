@@ -1,2225 +1,1766 @@
 [
   {
-    "id": "ie_butter_1",
-    "name": "Butter (Flora)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/871/920/026/9934/front_en.48.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_2",
-    "name": "Smooth Peanut Butter (Meridian)",
-    "price": "€2.49",
-    "store": "waitrose",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/421/371/1306/front_en.59.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_3",
-    "name": "Crunchy Peanut Butter (Meridian, Meridian Foods)",
-    "price": "€2.49",
-    "store": "Morrisons",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/421/371/1290/front_en.24.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_4",
-    "name": "Crunchy Peanut Butter (Meridian)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/421/300/1049/front_en.34.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_5",
-    "name": "Classic Houmous (Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/084/3427/front_en.41.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_6",
-    "name": "Peanut Butter Oat Bars (Deliciously ella)",
-    "price": "€2.49",
-    "store": "Sainsbury’s",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/048/284/0766/front_en.53.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_7",
-    "name": "Smooth Peanut Butter (Grandessa)",
+    "id": "ie_milk_1",
+    "name": "Heumilch Emmentaler (Milsani)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/146/472/7755/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/001/061/4594/front_en.107.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_butter_8",
-    "name": "Chocolate and Peanut Butter Flavour Vitamin & Protein Bar (Fulfil)",
-    "price": "€2.49",
-    "store": "Tesco Express",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/153/212/4179/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_9",
-    "name": "Crunchy Peanut Butter (Grandessa)",
-    "price": "€2.49",
-    "store": "aldi",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/146/472/7830/front_en.44.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_10",
-    "name": "Butter Chicken (Chef Select, Lidl, Select &amp; go)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/929/1176/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_11",
-    "name": "Irish butter (Avonmore)",
-    "price": "€2.49",
-    "store": "Kaufland",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/105/602/4389/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_12",
-    "name": "Smooth Peanut Butter (Meridian)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/421/300/1063/front_en.27.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_13",
-    "name": "Original Peanut Butter Stuffed Oat Bar (Pip & Nut)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/036/718/1946/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_14",
-    "name": "Smooth almond butter (Meridian)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/013/228/1796/front_en.35.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_15",
-    "name": "Smooth Almond Butter (Lidl, Maribel)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/959/4512/front_en.40.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_16",
-    "name": "CRUNCHY PEANUT butter (Grandessa)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/146/163/1406/front_en.11.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_17",
-    "name": "Original (Dairygold)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/103/761/1195/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_18",
-    "name": "Peanut Butter Oat Bar (deliciously ella)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/048/284/0759/front_en.66.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_19",
-    "name": "Tesco Tahini (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/426/941/3625/front_en.24.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_20",
-    "name": "Smooth Peanut Butter (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/189/871/9333/front_en.40.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_21",
-    "name": "Smooth Almond Butter (Meridian)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/013/228/4360/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_22",
-    "name": "French Croissant (Rowan Hill Bakery)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/944/0062/front_en.19.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_23",
-    "name": "Crunchy peanut butter (Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/961/5927/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_24",
-    "name": "Meridian 100% Crunchy Almond Butter (Meridian)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/013/228/1857/front_en.30.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_25",
-    "name": "All butter croissants (Bon App')",
-    "price": "€2.49",
-    "store": "aldi",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/041/2177/front_en.19.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_26",
-    "name": "Vegetable with fine butter herb sauce (Freshona)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/912/2876/front_en.35.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_27",
-    "name": "PEANUT BUTTER SMOOTH (Maribel)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/961/5910/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_28",
-    "name": "Irisch Gold",
-    "price": "€2.49",
-    "store": "Spar",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/910/000/008/6491/front_de.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_29",
-    "name": "PEANUT BUTTER PROTEIN BAR (GRENADE)",
-    "price": "€2.49",
-    "store": "Centra",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/022/120/3753/front_en.84.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_30",
-    "name": "Protein Peanut Butter (Bulk)",
-    "price": "€2.49",
-    "store": "bulk.com",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/034/374/0099/front_en.81.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_31",
-    "name": "Unsalted Dairy Butter (essential Waitrose)",
-    "price": "€2.49",
-    "store": "Waitrose",
-    "category": "butter",
-    "image_url": "",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_32",
-    "name": "Peanut Butter (Meridian)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/013/228/4308/front_en.32.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_33",
-    "name": "Irish Creamery Butter (Dairy Manor)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/034/1602/front_fr.11.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_34",
-    "name": "Nut Butter & Oat (RXBAR)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/019/390/800/5175/front_en.137.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_35",
-    "name": "Crunchy Peanut Butter (Maribel)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/962/0907/front_en.12.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_36",
-    "name": "Smooth Peanut Butter (Meridian Foods)",
-    "price": "€2.49",
-    "store": "tesco",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/013/228/5367/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_37",
-    "name": "BUTTER BEANS IN WATER (TESCO)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/139/918/3664/front_en.20.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_38",
-    "name": "Peanut Butter Cups minis unwrapped (Reese's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/003/400/047/0693/front_en.25.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_39",
-    "name": "Lower Cholesterol Butter (Kilkeely)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/039/9447/front_fr.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_40",
-    "name": "Peanut butter (Maribel)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/962/0853/front_en.17.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_41",
-    "name": "Kerrygold Creamery Butter (Kerrygold)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/103/800/2275/front_en.16.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_42",
-    "name": "Peanut Butter (Aldi)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/029/4261/front_en.26.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_43",
-    "name": "Lindor Raspberry and cream (Lindt)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/800/334/080/2299/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_44",
-    "name": "Cleansing Cream Shampoo (Cantu Shea Butter)",
-    "price": "€2.49",
-    "store": "Boots",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/081/751/301/5311/front_nl.14.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_46",
-    "name": "Butterschmalz (Meggle)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/403/490/000/8268/front_de.36.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_47",
-    "name": "CRISPY/ CROUSTILLANTES PEANUT BUTTER CHOCOLATE (SIMPLY PROTEIN)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/068/620/700/6146/front_en.35.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_48",
-    "name": "Crunchy peanut butter (Maribel)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/962/0860/front_en.19.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_49",
-    "name": "HALF FAT BUTTER (CONNACHT GOLD)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/981/700/2203/front_en.21.200.jpg",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_butter_50",
-    "name": "Butter Kopie (Arla)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "butter",
-    "image_url": "",
-    "last_updated": "2026-11-28 11:31:29 UTC"
-  },
-  {
-    "id": "ie_apples_1",
-    "name": "Apple & raisin oat bars (Deliciously ella)",
-    "price": "€2.49",
-    "store": "Sainsbury’s",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/048/284/0179/front_en.66.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_2",
-    "name": "Gut Health Granola Berry & Apple (health)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/936/568/5389/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_3",
-    "name": "APPLE + ELDERFLOWER (VIT-HIT)",
-    "price": "€2.49",
-    "store": "Colruyt",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/403/300/0220/front_en.53.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_4",
-    "name": "NO ADDED SUGAR GRANOLA APPLE & BERRY (Aldi, Harvest Morn)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/146/140/3782/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_5",
-    "name": "Vitamin water: Apple & Elderflower (Carrick Glen)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/942/1719/front_en.20.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_6",
-    "name": "PINK LADY® APPLES (TESCO)",
-    "price": "€2.49",
-    "store": "tesco",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/000/324/9833/front_en.36.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_7",
-    "name": "Rasberry and Apple Oaty Bars (Organix, organix goodies)",
-    "price": "€2.49",
-    "store": "tesco",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/502/412/184/6304/front_fr.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_8",
-    "name": "squashies apple and cherry (Swizzels)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/047/805/1140/front_en.8.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_9",
-    "name": "Easy Squeezy Apple & Blackcurrant (Lindhouse)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/989/6753/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_10",
-    "name": "Apple Lemon & Ginger Juice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/775/393/8314/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_11",
-    "name": "Daily 3-in-1 Apple + Blackcurrant Tablets (PHIZZ)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/044/785/0083/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_12",
-    "name": "Apfelmus (Beste Ernte)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/431/626/860/4031/front_en.23.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_13",
-    "name": "super smoothie CITRUS DEFENCE (innocent)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/886/223/7420/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_15",
-    "name": "Smoothies (Innocent kids apples and blackcurrants)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/886/263/3390/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_16",
-    "name": "Drumstick Squashies, sour cherry and apple",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/047/866/7013/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_17",
-    "name": "Colmans Apple Sauce (Colman's)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/871/410/053/5516/front_en.6.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_18",
-    "name": "Pure Apple Juice (Kulana)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/005/092/5827/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_19",
-    "name": "Bramley Apple Sauce (Aldi, Bramwells)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/018/6955/front_en.9.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_20",
-    "name": "Apple juice",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/012/4049/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_21",
-    "name": "Guava, Pineapple & Apple smoothie (innocent)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/886/283/1338/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_22",
-    "name": "Apple Juice (Lidl, Naturis)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/974/3309/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_23",
-    "name": "Apple strawberry grape juice (Eviva)",
-    "price": "€2.49",
-    "store": "LIDL",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/056/0812/front_en.5.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_24",
-    "name": "Apple Juice (Naturis)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/997/5427/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_25",
-    "name": "Apple + Elderflower Maté Tea + L-Carnitine (VIT-HIT LEAN & GREEN)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/403/300/0800/front_en.21.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_26",
-    "name": "Cloudy Apple Juice (Naturis)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_27",
-    "name": "ballygowan apple",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/948/397/0059/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_28",
-    "name": "Apple juice from concentrate (The Grower's Harvest)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/043/677/9414/front_en.20.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_29",
-    "name": "Concentrated apple and blackcurrant (Mi Wadi)",
-    "price": "€2.49",
-    "store": "Spar",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/102/600/8364/front_en.5.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_30",
-    "name": "Bramley Apple Pies 6 Pack (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/837/418/8618/front_en.13.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_31",
-    "name": "No added sugar Granola raspberry apple and carrot (Kellogg's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/382/720/2275/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_32",
-    "name": "Double Strength Squash Apple & Blackcurrant (Lidl, Lindhouse)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/040/1825/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_34",
-    "name": "apples",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/096/1619/front_en.9.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_35",
-    "name": "Apple and elderflower flavoured spring water (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/931/612/5940/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_36",
-    "name": "Irish apple cider vinegar",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/150/773/1418/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_37",
-    "name": "Apple juice from concentrate (Dunnes Stores)",
-    "price": "€2.49",
-    "store": "Dunnes Stores",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/987/400/0938/front_en.5.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_38",
-    "name": "Apple cider vinegar",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/873/200/4873/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_39",
-    "name": "Pressed Apple Juice (Dunnes Stores)",
-    "price": "€2.49",
-    "store": "Dunnes Stores",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/987/411/1962/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_40",
-    "name": "Apple syrup (Dunnes Stores)",
-    "price": "€2.49",
-    "store": "Dunnes Stores",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/987/428/3232/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_41",
-    "name": "26 D 20:09 mi Wadi 0% SUGAR APPLE & PEAR WITH B&D (Mi wadi)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/152/184/0400/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_42",
-    "name": "Apple & Raspberry Rice (Brooklea)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/025/2667/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_43",
-    "name": "Organic Soft Apple Biscotti (Bunalun Organic)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/150/092/1571/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_44",
-    "name": "Rice Apple (Müller)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/402/550/027/8106/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_45",
-    "name": "Apple, Mango, Spinach & Avocado Freshly Squeezed Juice (Naturis)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/967/9622/front_en.7.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_46",
-    "name": "Mangoes and Passion Fruits and Apples Smoothie (innocent)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/886/283/3912/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_47",
-    "name": "Apple wood Smoked Irish ham (Specially Selected)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/049/1875/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_48",
-    "name": "Apple & Raspberry (innocent)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/886/243/4027/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_49",
-    "name": "APPLE JUICE",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/991/2712/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_apples_50",
-    "name": "Double Concentrate Squash Apple & Blackcurrant (Lindhouse)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "apples",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/991/3061/front_en.13.200.jpg",
-    "last_updated": "2026-11-28 11:31:38 UTC"
-  },
-  {
-    "id": "ie_rice_1",
-    "name": "Korean Style Sticky Chicken with Jasmine Rice (Tesco)",
-    "price": "€2.49",
-    "store": "tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/001/059/6975/front_en.46.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_2",
-    "name": "Rice Krispies (Kellogg's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/000/000/7582/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_3",
-    "name": "Rice Krispies (Kellogg's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/931/902/9702/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_4",
-    "name": "Special K The Original (Kellogg's)",
-    "price": "€2.49",
-    "store": "Sainsbury's",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/012/716/3096/front_en.54.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_5",
-    "name": "Snack a Jacks Minis Rice & Corn Cakes Zingy Salt & Vinegar (Snack a Jacks)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/032/825/0687/front_en.36.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_6",
-    "name": "Rice crispies multigrain shapes (Kellogg's)",
+    "id": "ie_milk_2",
+    "name": "The original oat-ly barista edition oat drink (Oatly)",
     "price": "€2.49",
     "store": "Asda",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/008/319/7840/front_en.34.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/739/437/661/6228/front_en.197.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_rice_7",
-    "name": "SPANISH STYLE GRAINS (WORLDWIDE FOODS)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/020/6721/front_en.33.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_8",
-    "name": "Basmati Rice (Golden Sun (Lidl))",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/040/5625/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_9",
-    "name": "Lightly Salted Rice Cakes (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/775/391/8163/front_en.32.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_10",
-    "name": "SPECIAL MEXICAN STYLE RICE (WORLDWIDE FOODS)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/004/3340/front_en.65.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_11",
-    "name": "Basmati Rice (TESCO)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/035/821/8312/front_en.41.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_12",
-    "name": "Coco Pops (Kellogg's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/931/902/4479/front_en.13.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_13",
-    "name": "Rice Pudding (Belbake)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/039/7418/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_14",
-    "name": "Basmati Rice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/011/930/9235/front_en.37.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_15",
-    "name": "SALT & VINEGAR FLAVOUR RICE CAKES (TESCO)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/969/727/0109/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_16",
-    "name": "rice crispies (Kellogg's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/931/902/4165/front_en.22.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_17",
-    "name": "PILAU RICE (TESCO)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/352/697/0215/front_en.40.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_18",
-    "name": "Rice Cakes with Milk Chocolate Coating (Aldi, Savour Bakes)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/146/195/1771/front_en.29.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_19",
-    "name": "LOW FAT SPECIAL FLAKES RICE & WHOLEWHEAT (TESCO)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/114/085/1385/front_en.61.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_20",
-    "name": "Basmati Rice (Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/007/1974/front_en.72.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_21",
-    "name": "Sushi Rice (Vitasia, Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/048/2077/front_en.138.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_22",
-    "name": "Charming Chicken Risotto with Leek, Spring Onion & Herbs (Cully & Sully)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/151/142/1466/front_en.11.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_23",
-    "name": "Microwave Wholegrain Rice (Marks & Spencers)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/939/8119/front_en.11.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_24",
-    "name": "Special Savoury Chicken Flavour Rice (Worldwide Foods)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/034/1613/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_25",
-    "name": "Winter Grains (World Wide Foods)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/054/1884/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_26",
-    "name": "Long Grain Rice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/035/821/8152/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_27",
-    "name": "Classic Egg Fried Rice (Worldwide Foods)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/015/7955/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_28",
-    "name": "Milk chocolate Rice cakes (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/775/390/7761/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_29",
-    "name": "Salt & Vinegar No Fish Fillets (Plant Menu)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/047/4021/front_en.40.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_30",
-    "name": "Lightly Salted Rice Crackers (Asian Inspirations)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/045/1558/front_en.27.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_31",
-    "name": "CHIPOTLE BEEF CHILLI & Rice (MYPROTEIN)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/055/835/1325/front_en.46.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_32",
-    "name": "Basmati rice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/837/430/3608/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_33",
-    "name": "Classic Long Grain Rice (Aldi Worldwide Foods)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/015/7931/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_34",
-    "name": "Mushroom risotto (Cully & Sully)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/151/142/1442/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_35",
-    "name": "Crisp Rice (Harvest Morn)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/004/2268/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_36",
-    "name": "Chicken Korma with Basmati Rice (Marks & Spencers)",
-    "price": "€2.49",
-    "store": "Marks & Spencer",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/000/045/7521/front_en.25.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_37",
-    "name": "Milk chocolate rice cakes (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/426/813/8543/front_en.10.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_38",
-    "name": "Chocolate crunchy clusters (Harvest Morn)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/006/4536/front_en.33.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_39",
-    "name": "Special peri peri rice (Aldi)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/038/7024/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_40",
-    "name": "Barbecue High Protein Rice Cakes (M&S Food)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/938/3467/front_en.19.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_41",
-    "name": "Unsalted Rice Cakes with Sesame Seeds (Sondey, Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/008/3908/front_en.40.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_42",
-    "name": "Egg Rice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/035/821/8299/front_en.12.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_43",
-    "name": "Reispapier für Frühlingsröllchen (Lien Ying)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/401/320/088/0040/front_en.24.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_44",
-    "name": "Spicy Chicken with Brown Rice (FIT FOODS)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/038/310/1000/front_en.35.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_45",
-    "name": "Boil in Bag Wholegrain Rice (Ben's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/541/067/300/3690/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_46",
-    "name": "Massaman chicken curry (pure power)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/153/313/0056/front_en.8.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_47",
-    "name": "Thai green curry mix (Aldi)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/049/4524/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_48",
-    "name": "Firecracker Chicken & Rice (MYPROTEIN)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/055/835/1332/front_en.20.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_49",
-    "name": "Rice Krispie Squares Gooey Marshmallow (Kellogg's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/932/100/8863/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_rice_50",
-    "name": "Coco pops (Kellogg's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "rice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/008/354/5221/front_en.7.200.jpg",
-    "last_updated": "2026-11-28 11:31:47 UTC"
-  },
-  {
-    "id": "ie_yogurt_1",
+    "id": "ie_milk_3",
     "name": "Greek Style Natural Light 2% fat (Milbona)",
     "price": "€2.49",
     "store": "lidl",
-    "category": "yogurt",
+    "category": "milk",
     "image_url": "https://images.openfoodfacts.org/images/products/000/002/041/6690/front_en.230.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_2",
-    "name": "Total 5% Fat Greek Yogurt (Fage)",
+    "id": "ie_milk_4",
+    "name": "Philadelphia Full fat soft cheese (PHILADELPHIA)",
     "price": "€2.49",
-    "store": "Sainsbury's",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/520/105/401/7432/front_en.6.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "store": "Irish Market Data",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/220/169/3916/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_3",
-    "name": "Greek 10% fat authentic yogurt (Brooklea)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/006/0880/front_en.81.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_4",
+    "id": "ie_milk_5",
     "name": "Total 0% fat (Fage)",
     "price": "€2.49",
     "store": "co-op",
-    "category": "yogurt",
+    "category": "milk",
     "image_url": "https://images.openfoodfacts.org/images/products/520/105/401/7418/front_en.74.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_5",
-    "name": "Greek Style Plain (alpro)",
-    "price": "€2.49",
-    "store": "Delhaize",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/541/118/812/1213/front_en.212.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_6",
-    "name": "Strained cow's yogurt (ΓΑΛΠΟ)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/021/1172/front_en.26.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_7",
-    "name": "Greek Natural Yogurt 10% Fat (Milbona)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/057/7414/front_en.44.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_8",
+    "id": "ie_milk_6",
     "name": "Natural Thick And Creamy (The Coconut Collab)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "yogurt",
+    "category": "milk",
     "image_url": "https://images.openfoodfacts.org/images/products/068/056/985/4124/front_en.117.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_9",
-    "name": "Greek Natural Yogurt 0% Fat (Milikana)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/057/7391/front_en.42.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_10",
-    "name": "Total 0% Fat (Fage)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/520/105/401/7517/front_en.58.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_11",
-    "name": "Greek Yogurt (Tesco finest)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/232/026/9839/front_en.20.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_12",
-    "name": "Natural Kefir (Mlekovita)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/590/051/285/0290/front_en.29.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_13",
-    "name": "Greek style yogurt (TESCO)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/737/348/9593/front_en.34.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_14",
+    "id": "ie_milk_7",
     "name": "Greek 0% Fat Authentic Greek Yogurt (Brooklea)",
     "price": "€2.49",
     "store": "Aldi",
-    "category": "yogurt",
+    "category": "milk",
     "image_url": "https://images.openfoodfacts.org/images/products/408/860/006/0941/front_en.122.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_15",
-    "name": "GREEK YOGURT 0% (Brooklea)",
+    "id": "ie_milk_8",
+    "name": "kefir drink original (Biotiful gut health)",
+    "price": "€2.49",
+    "store": "ASDA",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/033/722/0415/front_en.41.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_9",
+    "name": "Total 5% Fat Greek Yogurt (Fage)",
+    "price": "€2.49",
+    "store": "Sainsbury's",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/520/105/401/7432/front_en.6.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_10",
+    "name": "Kefir Drink Original (Biotiful Dairy)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/146/398/2247/front_en.9.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/033/722/1085/front_en.23.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_16",
-    "name": "strained cow's yogurt 0% fat (ΓΑΛΠ)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/057/7339/front_it.37.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_17",
-    "name": "Greek style natural yoghurt (Aldi, Brooklea)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/026/6008/front_en.28.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_18",
-    "name": "Strawberry Quark (Graham's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/502/584/000/5294/front_en.53.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_19",
-    "name": "Milbona Creamy Greek Style Natural Irish Yogurt (Milbona)",
+    "id": "ie_milk_11",
+    "name": "Natural Cottage Cheese (Milbona)",
     "price": "€2.49",
     "store": "Lidl",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/993/3854/front_en.12.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/099/4945/front_en.109.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_20",
-    "name": "Clusters Yogurt Oats Double Choc (Kopadic)",
+    "id": "ie_milk_12",
+    "name": "Whole Nut Milk Chocolate with Roasted Hazelnuts (Fin Carré)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/000/5771/front_en.206.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_13",
+    "name": "cocoa orange (nakd.)",
+    "price": "€2.49",
+    "store": "Sainsbury's",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/008/870/1478/front_en.65.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_14",
+    "name": "PHILADELPHIA ORIGINAL (PHILADELPHIA)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/111/500/0821/front_en.71.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/220/169/5521/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_21",
+    "id": "ie_milk_15",
+    "name": "Greek 10% fat authentic yogurt (Brooklea)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/006/0880/front_en.81.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_16",
+    "name": "Total 0% Fat (Fage)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/520/105/401/7517/front_en.58.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_17",
+    "name": "Crème dessert saveur chocolat caramel (LIDL)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/992/0045/front_en.105.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_18",
+    "name": "Bolachas Belvita Breakfast Milk & Cereals (Belvita)",
+    "price": "€2.49",
+    "store": "Asda",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/220/201/8701/front_en.51.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_19",
+    "name": "FULL FAT SOFT CHEESE (TESCO, Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/796/739/5132/front_en.55.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_20",
+    "name": "Full Fat Soft Cheese (Milbona)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/010/3286/front_en.156.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_21",
+    "name": "Greek Natural Yogurt 10% Fat (Milbona)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/057/7414/front_en.44.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_22",
+    "name": "Greek Yogurt (Tesco finest)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/232/026/9839/front_en.20.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_23",
+    "name": "Mini Original (Babybel)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/307/378/091/8763/front_en.41.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_24",
+    "name": "Greek Natural Yogurt 0% Fat (Milikana)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/057/7391/front_en.42.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_25",
+    "name": "SOFT CHEESE (Lidl)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/010/3354/front_en.161.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_26",
+    "name": "Cheestrings (Strings & Things)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/018/713/0946/front_en.18.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_27",
+    "name": "Organic Milk Chocolate 37% Cocoa (Green & Black's)",
+    "price": "€2.49",
+    "store": "Waitrose",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/221/058/0092/front_en.32.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_28",
+    "name": "Greek style yogurt (TESCO)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/737/348/9593/front_en.34.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_29",
+    "name": "Soft Cheese Original (Aldi)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/004/6648/front_en.36.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_30",
+    "name": "Oat Organic Drink (Rude Health)",
+    "price": "€2.49",
+    "store": "Dunnes",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/012/028/1975/front_en.21.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_31",
+    "name": "Kokosnussdrink mit Soja, Barista (alpro)",
+    "price": "€2.49",
+    "store": "Michus Supermercados",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/541/118/811/9753/front_en.151.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_32",
+    "name": "Oat Milk (Barista Style) (Aldi, Acti Leaf)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/406/145/932/9834/front_en.32.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_33",
+    "name": "MINOR FIGURES BARISTA OAT (ORGANIC) (Minor Figures)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/040/608/0452/front_en.57.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_34",
+    "name": "Babybel Mini Original (Babehel)",
+    "price": "€2.49",
+    "store": "Centra",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/307/378/082/8628/front_en.12.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_35",
+    "name": "Baileys - Original Irish Cream (Baileys)",
+    "price": "€2.49",
+    "store": "Carrefour",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/501/101/310/0156/front_en.155.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_36",
+    "name": "Almond No Sugars (Acti Leaf)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/406/145/933/2896/front_en.50.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_37",
+    "name": "Oat Milk (Califia Farms)",
+    "price": "€2.49",
+    "store": "Morrisons",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/081/363/602/1932/front_en.30.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_38",
+    "name": "Light Philadelphia (Philadelphia)",
+    "price": "€2.49",
+    "store": "sainsbury-s",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/220/169/3954/front_en.45.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_39",
     "name": "Plain Soya Pot (Vemondo)",
     "price": "€2.49",
     "store": "Lidl",
-    "category": "yogurt",
+    "category": "milk",
     "image_url": "https://images.openfoodfacts.org/images/products/405/648/946/6598/front_en.68.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_22",
-    "name": "Yogurt Greco Naturale (Lidl)",
+    "id": "ie_milk_40",
+    "name": "Oat No Sugars plant based (LIDL)",
     "price": "€2.49",
     "store": "Lidl",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/433/561/929/9627/front_en.26.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/931/9238/front_en.55.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_23",
-    "name": "Everyday Essentials Fat Free Natural Yogurt (Aldi, Everyday Essentials)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/028/4910/front_en.27.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_24",
-    "name": "0% Fat Greek Yogurt (Tesco Finest)",
-    "price": "€2.49",
-    "store": "tesco",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/291/012/3336/front_en.27.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_25",
-    "name": "PROTEIN STRAWBERRY (insidea)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/021/2531/front_en.24.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_26",
-    "name": "Actimel Immune Support (Danone)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/005/833/0868/front_en.25.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_27",
-    "name": "GetPro Banana Yoghurt (Danone, Danone GetPRO)",
+    "id": "ie_milk_41",
+    "name": "Soya Unsweetened (Simply…)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/036/050/7736/front_en.28.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/433/561/910/6758/front_en.11.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_28",
-    "name": "Strawberry with Sweetness (Brooklea)",
+    "id": "ie_milk_42",
+    "name": "Cottage Cheese (Graham's)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/502/584/000/5195/front_en.29.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_43",
+    "name": "Natural Kefir (Mlekovita)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/590/051/285/0290/front_en.29.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_44",
+    "name": "Cold Milled Flaxseed (Linwoods)",
+    "price": "€2.49",
+    "store": "Amazon",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/501/688/700/3503/front_en.44.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_45",
+    "name": "Supreme Creamy (Violife, ARIVIA FOOD LIMITED LIABILITY COMPANY)",
+    "price": "€2.49",
+    "store": "Amazon",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/520/239/001/3836/front_en.141.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_46",
+    "name": "Oat Creamy plant based (Vemondo)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/951/7511/front_en.61.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_47",
+    "name": "full fat soft cheese (Milbona (Lidl))",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/986/1744/front_en.18.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_48",
+    "name": "VITAMIN & PROTEIN BAR (FULFIL)",
+    "price": "€2.49",
+    "store": "Jumbo",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/539/069/101/7919/front_en.80.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_49",
+    "name": "Soya Drink no added sugars plant-based (Lidl)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/969/5363/front_en.68.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
+  },
+  {
+    "id": "ie_milk_50",
+    "name": "BARISTA OAT (Acti leaf)",
     "price": "€2.49",
     "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/035/4835/front_en.25.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "category": "milk",
+    "image_url": "https://images.openfoodfacts.org/images/products/406/145/929/0349/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:04 UTC"
   },
   {
-    "id": "ie_yogurt_29",
+    "id": "ie_coffee_1",
+    "name": "Nescafé Azera Americano instant coffee (Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/844/529/004/4822/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_2",
+    "name": "Decaf Americano (Nescafé Azera)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/844/529/004/4853/front_en.26.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_3",
+    "name": "GOLD BLEND Instant Coffee (Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/607/7514/front_en.50.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_4",
+    "name": "kenya (Bellarom (Lidl))",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/963/9145/front_en.19.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_5",
+    "name": "Cappuccino (Nescafé, Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/844/529/174/6879/front_en.62.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_6",
+    "name": "Americano Intense Instant Coffee with Finely Ground Beans (Nescafé Azera)",
+    "price": "€2.49",
+    "store": "Tesco Express",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/844/529/004/4877/front_en.30.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_7",
+    "name": "Smooth Well-Rounded Medium Roast (Kenco)",
+    "price": "€2.49",
+    "store": "SuperValu",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/871/100/051/9325/front_en.10.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_8",
+    "name": "Elle & vire creme dessert cafe (Elle & Vire, Savencia)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/345/179/001/9135/front_fr.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_9",
+    "name": "Kaffee Prodomo entcoffeiniert (Dallmayr)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/400/816/711/3713/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_10",
+    "name": "Nescafe Gold, entkoffeiniert (Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/630/3910/front_en.8.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_11",
+    "name": "Iced Coffee Caramel (Huel)",
+    "price": "€2.49",
+    "store": "Spar",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/049/511/8050/front_en.28.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_12",
+    "name": "Decaf Organic Instant Coffee (Clipper)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/502/199/124/5534/front_en.27.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_13",
+    "name": "Italian Inspired (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/000/303/3401/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_14",
+    "name": "Coffee moments alcafe time",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/039/6590/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_15",
+    "name": "SB House blend lungo (Nespresso)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/727/9429/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_16",
+    "name": "Espresso Classico - Whole Beans (Barissimo, The Coffee Experts)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/406/146/462/9547/front_de.16.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_17",
+    "name": "Gold decaf (Marks & Spencers)",
+    "price": "€2.49",
+    "store": "Marks & Spencer",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/000/074/1378/front_en.14.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_18",
+    "name": "Kaffee - Classic Kräftig - löslicher Kaffee (Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/900/210/011/2417/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_19",
+    "name": "milder Kaffee (Dallmayr)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/400/816/702/3807/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_21",
+    "name": "Espresso Macchiato (Cowbelle)",
+    "price": "€2.49",
+    "store": "aldi",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/013/6295/front_en.18.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_22",
+    "name": "Nescafé (Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/691/787/804/4729/front_en.18.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_23",
+    "name": "Deluxe kenyan roadt ground coffee",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/099/1272/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_24",
+    "name": "Kenco RICH full bodied intense roast (Kenco)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/871/100/051/9356/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_26",
+    "name": "Rich Roast",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/045/7310/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_27",
+    "name": "Crema e gusto dolce caffè macinato (Lavazza)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/800/007/003/7328/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_28",
+    "name": "Amaroy Kaffee Classic (Aldi)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/406/145/800/3131/front_en.10.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_29",
+    "name": "Frappuccino Mocha Light (Starbucks)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/571/195/309/7911/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_30",
+    "name": "Italian style instant coffee (Marks & Spencer)",
+    "price": "€2.49",
+    "store": "Marks & Spencer",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/000/074/1507/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_31",
+    "name": "NESCAFÉ CLÁSICO (Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/002/800/046/9429/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_32",
+    "name": "99% Sugar Free Cappuccino (Avalanche)",
+    "price": "€2.49",
+    "store": "Coles",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/942/190/348/2730/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_33",
+    "name": "mokate cappuccino vanilla (Mokate)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/145/929/0349/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_34",
+    "name": "Maxwell House Rich Blend (Jacobs Douwe Egberts)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/871/100/051/6911/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_35",
+    "name": "51 THE COFFEE EXPERTS BARISSIMO STRONG & FULL BODI",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_36",
+    "name": "Cappuccino (Nescafé Dolce Gusto, Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/761/303/627/1905/front_en.52.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_37",
+    "name": "Caffè (Caffe Morettino)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/800/063/223/0129/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_40",
+    "name": "Capsa Crema doro (Dallmayr)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_41",
+    "name": "Wiener Gold Kaffee (Eduscho)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/900/233/816/3311/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_42",
+    "name": "Barista Premium (Lidl)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/001/636/9276/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_43",
+    "name": "Nescafé Smoovlatté (Nescafé)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/691/787/803/0623/front_en.6.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_44",
+    "name": "Intensi (alcafe)",
+    "price": "€2.49",
+    "store": "aldi",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/025/9963/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_45",
+    "name": "Organic Peruvian coffee (Supervalu)",
+    "price": "€2.49",
+    "store": "SuperValu",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/509/983/964/1879/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_46",
+    "name": "Java Sumatra coffee",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/509/983/925/9920/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_47",
+    "name": "Philiz Coffee",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/081/255/603/0000/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_48",
+    "name": "Coffee and Walnut",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/539/151/761/0444/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_49",
+    "name": "Velo Tandem Ground Coffee (Aldi)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/539/200/015/0966/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_coffee_50",
+    "name": "Costa Honduran ground coffee",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "coffee",
+    "image_url": "https://images.openfoodfacts.org/images/products/503/930/300/5271/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:15 UTC"
+  },
+  {
+    "id": "ie_pasta_1",
+    "name": "Classic BASIL PESTO (SACLA')",
+    "price": "€2.49",
+    "store": "Coles",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/800/106/037/5109/front_en.71.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_2",
+    "name": "Lasagne (Barilla, Barilla norge, EDEKA Barilla, EDEKA Hayunga Barilla)",
+    "price": "€2.49",
+    "store": "Bodega aurrera",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/807/680/952/3738/front_en.361.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_3",
+    "name": "Pesto Alla Genovese (Specially Selected)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/005/4513/front_en.27.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_4",
+    "name": "HEINZ TOMATO, GRANA PADANO & MASCARPONE PASTA SAUCE (Heinz)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/015/714/6342/front_en.31.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_5",
+    "name": "Tomato & Basil Sauce (Loyd Grossman)",
+    "price": "€2.49",
+    "store": "The co-operative",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/035/416/8550/front_en.22.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_6",
+    "name": "Chicken & Mushroom Flavour (POT noodle)",
+    "price": "€2.49",
+    "store": "coles",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/011/820/3503/front_en.115.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_7",
+    "name": "Potato Gnocchi (LIDL)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/904/1917/front_en.9.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_8",
+    "name": "Spinach and Ricotta Tortelloni (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/754/580/7132/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_9",
+    "name": "Medium Egg Noodles (Lidl, Taste Of)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/936/5310/front_en.20.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_10",
+    "name": "Medium Egg Noodles (TESCO)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/290/953/9339/front_en.18.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_11",
+    "name": "Tortiglioni N°83 (Barilla, Barilla Pasta)",
+    "price": "€2.49",
+    "store": "carrefour-fr",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/807/680/208/5837/front_en.145.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_12",
+    "name": "Fusilli (Tesco)",
+    "price": "€2.49",
+    "store": "tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/011/953/2305/front_en.114.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_13",
+    "name": "Hot chicken flavor ramen (Noodle Master)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/697/601/665/2691/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_14",
+    "name": "Pesto (Cucina)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/406/145/976/8732/front_en.29.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_15",
+    "name": "Pot Noodle Beef & Tomato flavour (Pot Noodle)",
+    "price": "€2.49",
+    "store": "tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/011/820/3497/front_en.85.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_16",
+    "name": "ORZO (TESCO finest*)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/232/075/2782/front_en.49.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_17",
+    "name": "Stir-In Pasta Sauce Tomato & Basil (Cucina)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/030/4717/front_en.10.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_18",
+    "name": "STRAIGHT TO WOK MEDIUM NOODLES (TESCO)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/291/043/3244/front_en.16.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_19",
+    "name": "Beef Ravioli (Heinz)",
+    "price": "€2.49",
+    "store": "tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/015/706/8750/front_en.20.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_20",
+    "name": "JOHN WEST Tuna light lunch (John West)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/017/105/0434/front_en.34.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_21",
+    "name": "Pot Noodle Original Curry flavour (King)",
+    "price": "€2.49",
+    "store": "Spar",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/011/820/3688/front_en.55.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_22",
+    "name": "Penne (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/011/931/9845/front_en.28.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_23",
+    "name": "Cheese And Tomato Tortelloni (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/796/739/4760/front_en.59.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_24",
+    "name": "Spaghetti Vollkorn (Alnatura)",
+    "price": "€2.49",
+    "store": "Alnatura",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/410/442/023/6974/front_en.35.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_25",
+    "name": "Smooth Tomato Pasta Sauce (Cucina)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/030/4632/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_26",
+    "name": "White Lasagne Sauce (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/775/391/1454/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_27",
+    "name": "noodles & broth satay style (itsu)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/103/530/0195/front_en.5.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_28",
+    "name": "Lasagne Sheets (Chef Select, Gut Langenhof)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/027/7345/front_en.43.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_29",
+    "name": "Cucina fusilli cooked (Aldi)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/010/3808/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_30",
+    "name": "Grated Mozzarella (Emporium)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/850/072/3212/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_31",
+    "name": "Tagliatelle (Tesco)",
+    "price": "€2.49",
+    "store": "tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/043/610/1949/front_en.21.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_32",
+    "name": "King Prawn Tomato and Basil Pasta Salad (M&S Food)",
+    "price": "€2.49",
+    "store": "Marks & Spencer",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/000/067/6403/front_en.30.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_33",
+    "name": "Arrabbiata Sauce (M&S Food)",
+    "price": "€2.49",
+    "store": "M&S Food",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/927/3638/front_en.11.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_34",
+    "name": "Sundried Tomato pasta sauce (Lidl)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/930/6849/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_35",
+    "name": "noodles & broth chick'n ramen (itsu)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/103/530/0232/front_en.6.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_36",
+    "name": "Chunky Mushroom Pasta Sauce (Cucina)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/030/4625/front_en.13.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_37",
+    "name": "Tomatoe stir in (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/969/768/5149/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_38",
+    "name": "Rigatoni pasta (Tesco Finest)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/969/768/7204/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_39",
+    "name": "Double cheeseburger macaroni (Hamburger Helper)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/065/272/971/0809/front_en.58.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_40",
+    "name": "Bolognese Sauce - No Added Sugar (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/737/396/4953/front_en.26.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_41",
+    "name": "Conchiglie (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/011/953/2329/front_en.13.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_42",
+    "name": "Tomato & Basil Pasta Sauce (Dolmio)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/501/003/400/2357/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_43",
+    "name": "Pesto Lasagne Tofu (Vemondo)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/096/8601/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_44",
+    "name": "出前一丁 (Nissin, Nissin Demae)",
+    "price": "€2.49",
+    "store": "Oriental Express",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/489/787/800/0012/front_en.52.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_45",
+    "name": "Spaghetti (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/046/266/9178/front_en.27.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_46",
+    "name": "TOMATO & BASIL SAUCE FOR MEATBALLS (TESCO)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/291/083/4522/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_47",
+    "name": "Parmesan Raviola (M&S Food)",
+    "price": "€2.49",
+    "store": "M&S Food",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/000/002/3238/front_en.20.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_48",
+    "name": "Honey roast scottish salmon pasta salad (Marks & Spencer)",
+    "price": "€2.49",
+    "store": "Marks & Spencer",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/000/092/6225/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_49",
+    "name": "LASAGNE (Beef Lasagnae)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/984/6741/front_en.11.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_pasta_50",
+    "name": "Bolognese (Inzersdorfer)",
+    "price": "€2.49",
+    "store": "Billa",
+    "category": "pasta",
+    "image_url": "https://images.openfoodfacts.org/images/products/900/260/065/5025/front_en.22.200.jpg",
+    "last_updated": "2026-11-29 11:43:19 UTC"
+  },
+  {
+    "id": "ie_chocolate_1",
+    "name": "Extra fine dark chocolate (Lindt)",
+    "price": "€2.49",
+    "store": "Ah",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/9759/front_en.544.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_2",
+    "name": "Cioccolato Fondente Deciso (Lindt)",
+    "price": "€2.49",
+    "store": "Jumbo",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/8363/front_en.500.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_3",
+    "name": "INTENSE DARK 85% COCOA (GREEN & BLACK'S ORGANIC)",
+    "price": "€2.49",
+    "store": "tesco",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/221/058/4724/front_en.95.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_4",
+    "name": "Crunchy Oats & Dark Chocolate (Nature Valley, GENERAL MILLS IBERICA S.A.U.)",
+    "price": "€2.49",
+    "store": "Auchan",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/841/007/680/1197/front_en.89.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_5",
+    "name": "Organic 70% Dark Chocolate Bar (Green & Black's)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/221/057/8464/front_en.83.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_6",
+    "name": "Extra Dark 85% Cocoa (LIDL)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/936/6461/front_en.41.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_7",
+    "name": "CACAO (Belbake)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/923/2872/front_en.202.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_8",
+    "name": "Whole Nut Milk Chocolate with Roasted Hazelnuts (Fin Carré)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/000/5771/front_en.206.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_9",
+    "name": "CRISPY MINIS CHOCOLATE CHIP (Weetabix)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/501/002/922/9035/front_en.30.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_10",
+    "name": "Crunchy Oats & Dark Chocolate (Nature Valley)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/841/007/660/0479/front_en.82.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_11",
+    "name": "Hot Chocolate Powder (Cadbury)",
+    "price": "€2.49",
+    "store": "Morrisons",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/503/466/002/1582/front_en.114.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_12",
+    "name": "85% Cocoa - Dark Chocolate (Moser Roth)",
+    "price": "€2.49",
+    "store": "aldi",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/013/2334/front_en.33.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_13",
+    "name": "Organic Milk Chocolate 37% Cocoa (Green & Black's)",
+    "price": "€2.49",
+    "store": "Waitrose",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/221/058/0092/front_en.32.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_14",
+    "name": "Dark Chocolate Chip Oat Biscuits (nairn's)",
+    "price": "€2.49",
+    "store": "Co-op",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/006/123/220/2556/front_en.24.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_15",
+    "name": "70% Dark Chocolate (Moser Roth)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/013/2341/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_16",
+    "name": "Chocolate and Peanut Butter Flavour Vitamin & Protein Bar (Fulfil)",
+    "price": "€2.49",
+    "store": "Tesco Express",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/539/153/212/4179/front_en.4.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_17",
+    "name": "Jaffa Cakes (Tower Gate)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/000/5573/front_en.125.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_18",
+    "name": "Salted dark chocolate almonds (Forest Feast)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/502/237/405/1872/front_en.7.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_19",
+    "name": "Madagascar Dark Chocolate (Preferred Selection)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/026/1375/front_en.39.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_20",
+    "name": "Choco Shells (Crownfield)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/006/7274/front_en.90.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_21",
+    "name": "Dark chocolate nuts & sea salt (KIND)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/015/952/8511/front_en.23.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_22",
+    "name": "Butter Biscuits Milk Chocolate (Sondey)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/000/5542/front_en.40.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_23",
+    "name": "Nutella (Nutella, Ferrero)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/502/041/112/1151/front_en.19.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_24",
+    "name": "VITAMIN & PROTEIN BAR (FULFIL)",
+    "price": "€2.49",
+    "store": "Jumbo",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/539/069/101/7919/front_en.80.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_25",
+    "name": "Hazelnut Chocolate Spread (Choco Nussa)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/914/3888/front_en.57.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_26",
+    "name": "Muesli Bars Chocolate (Crownfield)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/042/2684/front_en.404.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_27",
+    "name": "Mint Intense Dark Chocolate (Lindt Excellence)",
+    "price": "€2.49",
+    "store": "Dunnes Stores",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/8417/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_28",
+    "name": "Nutella Hazelnut Spread With Cocoa (Nutella, Ferrero)",
+    "price": "€2.49",
+    "store": "Spar",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/008/017/7128/front_en.10.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_29",
+    "name": "Coco Pops (Kellogg's)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/931/902/4479/front_en.13.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_30",
+    "name": "Grenade White Chocolate Cookie Carb Killa Bar (Grenade)",
+    "price": "€2.49",
+    "store": "Sainsbury's",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/022/120/1810/front_en.81.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_31",
+    "name": "Kind Protein Dark Chocolate Nut (Kind)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/015/953/7834/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_32",
+    "name": "High Protein Chocolate Flavour (Milbona)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/954/2926/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_33",
+    "name": "DATE BITES PEANUT & COCOA (Alesto)",
+    "price": "€2.49",
+    "store": "Lidl",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/405/648/983/4267/front_en.31.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_34",
     "name": "KVARG White Chocolate Flavour (Nestlé Lindahl's)",
     "price": "€2.49",
     "store": "Tesco",
-    "category": "yogurt",
+    "category": "chocolate",
     "image_url": "https://images.openfoodfacts.org/images/products/302/329/003/7577/front_en.48.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_yogurt_30",
-    "name": "Mango And Vanilla Yogurt (Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/433/561/900/5778/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_31",
-    "name": "Peach & Passion Fruit Protein Yogurt (Brooklea)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/021/2548/front_en.47.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_32",
-    "name": "Protein Lemon Cheesecake Inspired (Brooklea)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/056/4753/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_33",
-    "name": "Icelandic Style Strawberry Skyr (Milbona)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/949/1224/front_en.54.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_34",
-    "name": "SOURCE OF Brooklea PROTEIN AUTHENTIC GREEK YOGURT (Brooklea)",
+    "id": "ie_chocolate_35",
+    "name": "Bounty Chocolate Bars 4x2 (Bounty)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/936/511/8207/front_en.14.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/015/955/6781/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_yogurt_35",
-    "name": "Kvarg (Lindahls)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/302/329/001/8415/front_en.29.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_36",
-    "name": "Organic Greek Style Coconut Bio Live Yogurt (Rachel's Organic)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/502/163/811/6753/front_en.31.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_37",
-    "name": "Laktosefrei Joghurt Mild (Milsani)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/145/802/0251/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_38",
-    "name": "Fat Free Natural Greek Style Yogurt (Brooklea)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/028/4941/front_en.27.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_39",
-    "name": "Soya alternative to greek style yogurt (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/969/776/7913/front_en.32.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_40",
-    "name": "Blueberry yogurt bowl (Marks & Spencers)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/943/1205/front_en.13.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_41",
-    "name": "Whole Bio Organic natural live yoghurt (Glenisk)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/974/900/1923/front_es.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_42",
-    "name": "Skyr Raspberry (Grahams)",
-    "price": "€2.49",
-    "store": "Asda",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/502/584/000/4754/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_43",
-    "name": "Benecol (Benecol)",
-    "price": "€2.49",
-    "store": "Sainsbury's",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/594/010/0513/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_44",
-    "name": "Protein Yogurt: Strawberry (Bakoma)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/590/019/703/0895/front_en.7.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_45",
-    "name": "Vanilla High Protein Yogurt (M&S Food)",
-    "price": "€2.49",
-    "store": "Marks & Spencer",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/938/1074/front_en.45.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_46",
-    "name": "Protein Raspberry (Brooklea)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/021/2593/front_en.14.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_47",
-    "name": "Low Fat Greek Yoghurt (Milbona)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/993/3861/front_en.8.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_48",
-    "name": "Dairy dessert Mon Grec - Strawberry and lemon (Elle & Vire, Elle&Vire International, Savencia)",
-    "price": "€2.49",
-    "store": "Toutes enseignes GMS",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/345/179/001/1856/front_fr.35.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_49",
-    "name": "Gut Health Strawberry (Activia, Danone)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/036/050/6289/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_yogurt_50",
-    "name": "Peach Quark (Graham's)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "yogurt",
-    "image_url": "https://images.openfoodfacts.org/images/products/502/584/000/5270/front_en.38.200.jpg",
-    "last_updated": "2026-11-28 11:31:54 UTC"
-  },
-  {
-    "id": "ie_juice_1",
-    "name": "Chopped Tomatoes (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/754/574/5946/front_en.33.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_2",
-    "name": "APPLE + ELDERFLOWER (VIT-HIT)",
-    "price": "€2.49",
-    "store": "Colruyt",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/403/300/0220/front_en.53.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_3",
-    "name": "RAW SHIELD+ (MOCKINGBIRD RAW PRESS)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/040/646/2296/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_4",
-    "name": "Pomerančový džus (Solevita, Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/923/8676/front_cs.72.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_5",
-    "name": "NEVER FROM CONCENTRATE Juice COMPANY 100% PURE PRE (The Juice Company)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/145/979/0016/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_6",
-    "name": "Sweet Pineapple Slices In Juice (Four Seasons)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/017/3108/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_7",
-    "name": "Lemon Juice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/837/402/3513/front_en.27.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_8",
-    "name": "Orange Juice With Bits (The Juice Company Aldi)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/406/145/997/9169/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_9",
-    "name": "Vimto (Nichols plc, Vimto)",
-    "price": "€2.49",
-    "store": "B&M",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/043/800/7095/front_en.33.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_10",
-    "name": "Raw activate (Mockingbird Raw Press)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/040/646/2272/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_11",
-    "name": "CHOPPED TOMATOES IN A RICH TOMATO JUICE (Cucina)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/014/5112/front_en.22.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_12",
-    "name": "Easy Squeezy Orange (Lindhouse)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/989/6760/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_13",
-    "name": "Boost Berry Rooibos Tea + Ginseng (Vit Hit)",
-    "price": "€2.49",
-    "store": "Sainsbury's",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/403/300/0381/front_en.43.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_14",
-    "name": "Orange & Mango Juice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/200/325/0970/front_en.35.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_15",
-    "name": "Pear Quarters In Juice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/011/922/6945/front_en.8.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_16",
-    "name": "Orange Juice (Naturis)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/997/5410/front_en.14.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_17",
-    "name": "Easy Squeezy Apple & Blackcurrant (Lindhouse)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/989/6753/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_18",
-    "name": "mi wadi orange (Britvic Ireland)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/539/152/183/0098/front_en.23.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_19",
-    "name": "Cranberry juice drink (Aldi)",
-    "price": "€2.49",
-    "store": "Aldi",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/014/1046/front_en.11.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_20",
-    "name": "Petit Pain Pack (Fentimans, Naturis, Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/923/8102/front_en.8.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_21",
-    "name": "Apple Lemon & Ginger Juice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/775/393/8314/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_22",
-    "name": "Orange juice",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/905/8762/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_23",
-    "name": "Immun Shot (innocent)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/009/620/3415/front_en.9.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_24",
-    "name": "Juicy Vitamin Water with Water Kefir, Dragon fruit and Peach Juice (Good Gut)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/938/5713/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_25",
-    "name": "CLASSIC CAESAR SALAD (Dunnes Stores)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/000/8093/front_en.18.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_26",
-    "name": "Cranberry juice (Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/091/3403/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_27",
-    "name": "super smoothie CITRUS DEFENCE (innocent)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/886/223/7420/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_28",
-    "name": "Orangen Nektar (Clever)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_29",
-    "name": "Smooth orange (innocent)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/503/886/243/9497/front_en.33.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_30",
-    "name": "William pear halves in juice (Freshona)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/911/3799/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_31",
-    "name": "Mockingbird (Raw Defence)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/506/100/513/0012/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_32",
-    "name": "Orange Juice (Lidl)",
-    "price": "€2.49",
-    "store": "Lidl",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/997/5380/front_en.4.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_33",
-    "name": "Pure Apple Juice (Kulana)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/005/092/5827/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_34",
-    "name": "hohes C milder Multivitamin (Hohes C)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/404/851/766/7688/front_en.14.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_35",
-    "name": "Fruit & barley peach (Coop Gro)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/051/1715/front_en.11.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_36",
-    "name": "Apple juice",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/408/860/012/4049/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_37",
-    "name": "Pure Squeezed Orange Juice Smooth (Dunnes Stores)",
+    "id": "ie_chocolate_36",
+    "name": "KVARG STRACCIATELLA (Nestlé LINDAHL'S)",
     "price": "€2.49",
     "store": "Dunnes Stores",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/987/411/1917/front_en.5.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/302/329/002/5338/front_en.58.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_juice_38",
-    "name": "Orange,lemon & pineaple (Tesco)",
+    "id": "ie_chocolate_37",
+    "name": "Skinny Whip Mint (Skinny Bars)",
     "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/969/777/2177/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
+    "store": "Aldi",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/631/550/1027/front_en.73.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_juice_39",
-    "name": "J20 Orange 4 x 250ml",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/501/010/211/7860/front_en.30.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_40",
-    "name": "Cranberry juice (Dunnes Stores)",
-    "price": "€2.49",
-    "store": "Dunnes Stores",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/987/400/0983/front_en.5.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_41",
-    "name": "Pure Orange Juice (Dunnes Stores)",
-    "price": "€2.49",
-    "store": "Dunnes Stores",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/987/400/0952/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_42",
-    "name": "Robinsons Lemon Lime & Ginseng (Robinsons)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/009/619/9862/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_43",
-    "name": "Chopped Tomatoes in Tomato Juice (my family favourites)",
-    "price": "€2.49",
-    "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/509/987/407/7398/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_44",
-    "name": "Pineapple juice (Tesco)",
-    "price": "€2.49",
-    "store": "Tesco",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/505/951/274/1692/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_45",
-    "name": "Apple Juice (Lidl, Naturis)",
+    "id": "ie_chocolate_38",
+    "name": "Chips Paprika (Bravo)",
     "price": "€2.49",
     "store": "Lidl",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/974/3309/front_en.15.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/000/002/008/0198/front_en.48.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_juice_46",
-    "name": "Apple strawberry grape juice (Eviva)",
-    "price": "€2.49",
-    "store": "LIDL",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/000/002/056/0812/front_en.5.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
-  },
-  {
-    "id": "ie_juice_47",
-    "name": "coca cola (Coca-Cola)",
+    "id": "ie_chocolate_39",
+    "name": "Hot chocolate (MediKills)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/011/262/6940/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/221/059/2996/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_juice_48",
-    "name": "FANTA lemon Jow calorie 5% lemon Juice (Fanta)",
+    "id": "ie_chocolate_40",
+    "name": "Dark chocolate (rainforest alliance certified) (IKEA)",
+    "price": "€2.49",
+    "store": "IKEA",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/110/524/748/0000/front_en.3.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_41",
+    "name": "Rice Cakes with Milk Chocolate Coating (Aldi, Savour Bakes)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/406/146/195/1771/front_en.29.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_42",
+    "name": "Gold Standard 100% Whey Double Rich Chocolate (Optimum Nutrition)",
+    "price": "€2.49",
+    "store": "Dunnes",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/506/024/560/0507/front_en.27.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_43",
+    "name": "Czekolada Mleczna (Milka)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/500/011/266/2665/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/220/226/2463/front_en.36.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_juice_49",
-    "name": "freshly squeezed Valencia orange juice (Deluxe, Deluxe Lidl)",
+    "id": "ie_chocolate_44",
+    "name": "Choco Hoops (Harvest Morn)",
     "price": "€2.49",
-    "store": "lidl",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/405/648/991/2576/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
+    "store": "Aldi",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/014/0261/front_en.47.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   },
   {
-    "id": "ie_juice_50",
-    "name": "Orange And Mango Juice (Tropicana)",
+    "id": "ie_chocolate_45",
+    "name": "Wispa (Cadbury)",
+    "price": "€2.49",
+    "store": "Amazon",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/762/221/047/0126/front_en.68.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_46",
+    "name": "Utopia Double Cherry (Magnum)",
     "price": "€2.49",
     "store": "Irish Market Data",
-    "category": "juice",
-    "image_url": "https://images.openfoodfacts.org/images/products/121/000/201/0429/front_en.3.200.jpg",
-    "last_updated": "2026-11-28 11:32:01 UTC"
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/871/132/766/3961/front_pl.21.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_47",
+    "name": "Milk Chocolate Digestives (Belmont Biscuits)",
+    "price": "€2.49",
+    "store": "Aldi",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/408/860/010/8643/front_en.46.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_48",
+    "name": "Toffifee (Storck)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/401/440/093/4496/front_en.38.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_49",
+    "name": "Dark Chocolate Chips (Tesco)",
+    "price": "€2.49",
+    "store": "Tesco",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/505/394/731/2168/front_en.17.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
+  },
+  {
+    "id": "ie_chocolate_50",
+    "name": "CRISPY/ CROUSTILLANTES PEANUT BUTTER CHOCOLATE (SIMPLY PROTEIN)",
+    "price": "€2.49",
+    "store": "Irish Market Data",
+    "category": "chocolate",
+    "image_url": "https://images.openfoodfacts.org/images/products/068/620/700/6146/front_en.35.200.jpg",
+    "last_updated": "2026-11-29 11:43:29 UTC"
   }
 ]
